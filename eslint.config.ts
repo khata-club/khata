@@ -4,13 +4,7 @@ import pluginVue from 'eslint-plugin-vue'
 import skipFormatting from '@vue/eslint-config-prettier/skip-formatting'
 
 export default defineConfigWithVueTs(
-  globalIgnores([
-    '**/dist/**',
-    '**/storybook-static/**',
-    '**/coverage/**',
-    '**/.wrangler/**',
-    '**/worker-configuration.d.ts',
-  ]),
+  globalIgnores(['**/dist/**', '**/storybook-static/**', '**/coverage/**']),
   pluginVue.configs['flat/essential'],
   vueTsConfigs.recommended,
   skipFormatting,

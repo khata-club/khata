@@ -1,8 +1,0 @@
-<script setup lang="ts">
-import ConsentBanner from './components/ConsentBanner.vue'
-</script>
-
-<template>
-  <RouterView />
-  <ConsentBanner />
-</template>

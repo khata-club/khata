@@ -1,30 +1,18 @@
 # Khata.club
 
-pnpm + Turborepo monorepo.
-
-| Path          | Package        | Description                                                                                                                                        |
-| ------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `apps/money`  | `@khata/money` | Personal finance app with a Vue SPA, a Hono Worker backed by Cloudflare D1, Better Auth (Google), and GA4. See [its README](apps/money/README.md). |
-| `packages/ui` | `@khata/ui`    | Vue 3 component library, with Storybook                                                                                                            |
+[Calm Kit](packages/ui) is a Vue 3 component library in a pnpm and Turborepo workspace.
 
 Requires Node `^22.18 || >=24.12` and pnpm (via `corepack enable`).
 
 ```bash
 pnpm install
-pnpm dev              # Money app at http://localhost:5173
 pnpm storybook        # Calm Kit Storybook at http://localhost:6006
-pnpm build            # production builds
+pnpm build            # build the component library
 pnpm typecheck
 pnpm test
 pnpm lint
 pnpm format
 ```
-
-See the [Money app setup](apps/money/README.md#run-locally) for local configuration and migrations.
-
-The Money app depends on Calm Kit through `workspace:*`. In development, Vite
-resolves the kit to source via the `development` export condition for HMR.
-Production builds and type checking use the built `dist`.
 
 ## Calm Kit (`@khata/ui`)
 

@@ -43,8 +43,3 @@ __screenshots__/
 
 # Storybook
 storybook-static
-
-# Cloudflare Workers
-.wrangler
-.dev.vars*
-!.dev.vars.example
