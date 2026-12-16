@@ -60,7 +60,7 @@ export const Dashboard: Story = {
       <KAppShell v-model:sidebar-open="open">
         <template #sidebar>
           <KSidebar label="Dashboard">
-            <template #header><span class="text-xl font-bold tracking-[0.04em]">dak<span class="font-medium text-primary">.khata</span></span></template>
+            <template #header><span class="text-xl font-bold tracking-[0.04em]">Acme</span></template>
             <KSidebarSection v-for="g in groups" :key="g.title" :title="g.title || undefined">
               <KNavItem v-for="i in g.items" :key="i.label" :icon="i.icon" :current="current === i.label" @click="current = i.label; open = false">{{ i.label }}</KNavItem>
             </KSidebarSection>

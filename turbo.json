@@ -27,9 +27,6 @@
     "deploy": {
       "dependsOn": ["build"],
       "cache": false
-    },
-    "synth": {
-      "outputs": ["cdk.out/**"]
     }
   }
 }

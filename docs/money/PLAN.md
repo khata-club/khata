@@ -10,7 +10,7 @@ The user wants a new personal-finance app for Indian individuals built on that U
 - Cloudflare D1 with Better Auth.
 - GA4 events.
 
-The stack follows the conventions in `docs/dak/PLAN.md`: Workers + Hono + D1 + Drizzle + Better Auth, vitest-pool-workers, and green `lint`/`format:check`/`typecheck`/`test`/`build`.
+The backend uses Cloudflare Workers with Hono, D1, Drizzle, and Better Auth. Worker tests run in Vitest with `@cloudflare/vitest-plugin`. The app follows the monorepo's `lint`, `format:check`, `typecheck`, `test`, and `build` checks.
 
 Decisions confirmed with the user:
 

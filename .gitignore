@@ -48,6 +48,3 @@ storybook-static
 .wrangler
 .dev.vars*
 !.dev.vars.example
-
-# AWS CDK
-cdk.out

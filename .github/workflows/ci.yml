@@ -31,5 +31,3 @@ jobs:
       - run: pnpm build
       - run: pnpm typecheck
       - run: pnpm test
-      - name: CDK synth
-        run: pnpm --filter @khata/dak-aws synth -q

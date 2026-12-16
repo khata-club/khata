@@ -99,7 +99,14 @@ export const Details: Story = {
       return {
         range,
         Globe,
-        code: `await dak.emails.send({\n  from: 'Acme <hello@acme.dev>',\n  to: 'priya@example.com',\n  subject: 'Your login code',\n  html: '<p>123456</p>',\n})`,
+        code: `await fetch('/api/messages', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    to: 'priya@example.com',
+    subject: 'Welcome to Acme',
+  }),
+})`,
       }
     },
     template: `
@@ -107,14 +114,14 @@ export const Details: Story = {
         <KDateRangePicker v-model="range" today="2026-11-05" />
         <KKeyValue :items="[
           { key: 'id', label: 'Email ID', value: 'em_01JC3ZB1Q8', mono: true },
-          { key: 'provider', label: 'SES message ID', value: '0100018f-7a1c-…', mono: true },
+          { key: 'provider', label: 'Provider message ID', value: '0100018f-7a1c-…', mono: true },
           { key: 'stream', label: 'Stream', value: 'authentication' },
           { key: 'template', label: 'Template', value: 'otp · v3' },
         ]" />
         <KTimeline label="Delivery trace" :items="[
           { id: 'a', title: 'Accepted', time: '12:04:11.020' },
           { id: 'b', title: 'Rendered', time: '12:04:11.034', duration: '14 ms' },
-          { id: 'c', title: 'Submitted to SES', time: '12:04:11.210', duration: '176 ms', tone: 'primary' },
+          { id: 'c', title: 'Submitted to provider', time: '12:04:11.210', duration: '176 ms', tone: 'primary' },
           { id: 'd', title: 'Delivered', time: '12:04:13.402', duration: '2.19 s', tone: 'success', description: '250 2.0.0 OK' },
         ]" />
         <KCopyField label="DKIM CNAME" value="abc123._domainkey.acme.dev" />
