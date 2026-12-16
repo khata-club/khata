@@ -14,8 +14,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "storybook": "turbo run storybook --filter=@khata/ui",
-    "test": "turbo run test",
-    "storybook:glass": "turbo run storybook --filter=@khata/glass"
+    "test": "turbo run test"
   },
   "devDependencies": {
     "@vue/eslint-config-prettier": "^10.2.0",

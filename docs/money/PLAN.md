@@ -2,7 +2,7 @@
 
 ## Context
 
-`origin/develop` holds the `@khata/ui` Calm Kit and the `khata.club` marketing page (`apps/web`). The kit has Vue 3, Tailwind v4, Reka UI, 30 finance charts, `KCreditCard` and the form kit. The local `develop` is still at the license commit, so first step is `git pull origin develop` (fast-forward).
+At the start of this work, `origin/develop` contained the `@khata/ui` Calm Kit and a standalone khata.club marketing page. The kit has Vue 3, Tailwind v4, Reka UI, 30 finance charts, `KCreditCard` and the form kit.
 
 The user wants a new personal-finance app for Indian individuals built on that UI. Constraints:
 
@@ -62,7 +62,7 @@ apps/money/
 ```
 
 - **`wrangler.jsonc`** sets `assets` with `not_found_handling: "single-page-application"` and `run_worker_first: ["/api/*"]`, plus a `DB` D1 binding (`khata-money`), `compatibility_flags: ["nodejs_compat"]` and `dev`/`production` envs. Secrets: `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `BETTER_AUTH_URL`.
-- **Front end:** copy the CSS and fonts setup from `apps/web/src/main.ts` and `apps/web/src/assets/main.css`, and the tsconfig split from `apps/web`. Add `vue-router` and `@tanstack/vue-query`. A `fetch` wrapper sends `credentials: 'include'`.
+- **Front end:** use the Calm Kit fonts and Tailwind theme, with separate TypeScript configs for the SPA, Vite, and Worker. Add `vue-router` and `@tanstack/vue-query`. A `fetch` wrapper sends `credentials: 'include'`.
 - **Root changes:** README table, `turbo.json` (`deploy`, `db:migrate` tasks), `.gitignore` (`.wrangler`, `.dev.vars`), and the ESLint ignore for `worker-configuration.d.ts`.
 
 ### Data (Drizzle, SQLite/D1)

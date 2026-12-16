@@ -5,13 +5,5 @@
   "printWidth": 100,
   "plugins": ["prettier-plugin-tailwindcss"],
   "tailwindStylesheet": "./packages/ui/src/styles/index.css",
-  "tailwindFunctions": ["cva", "cn"],
-  "overrides": [
-    {
-      "files": ["packages/glass/**", "apps/web/**"],
-      "options": {
-        "tailwindStylesheet": "./packages/glass/src/styles/index.css"
-      }
-    }
-  ]
+  "tailwindFunctions": ["cva", "cn"]
 }
